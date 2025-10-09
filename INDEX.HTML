@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infinity Wood Floor Miami</title>
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <h1>Wood Floor Miami</h1>
+    <nav>
+    <ul>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#sobre">Sobre Nosotros</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <h2 id="typing"></h2><div class="cursor"></div>
+    <p>Elegancia y calidad que transforman tu espacio.</p>
+    <a href="#productos" class="btn">Ver productos</a>
+</section>
+
+<!-- ===== PRODUCTOS ===== -->
+<section class="productos" id="productos">
+    <h2>Nuestros Productos</h2>
+    <div class="grid">
+    <div class="producto" tabindex="0">
+        <img src="/images/deborah-cortelazzi-gREquCUXQLI-unsplash (1).jpg" loading="lazy" alt="Suelos Roble">
+        <h3>Roble Natural</h3>
+        <p>Duradero y con un acabado clásico para cualquier hogar.</p>
+    </div>
+    <div class="producto" tabindex="0">
+        <img src="/images/steven-ungermann-CVTmLMv5oG4-unsplash.jpg" loading="lazy" alt="Suelos Nogal">
+        <h3>Nogal Oscuro</h3>
+        <p>Estilo elegante con tonos profundos y sofisticados.</p>
+    </div>
+    <div class="producto" tabindex="0">
+        <img src="/images/rvbina-eynCMRr_aQk-unsplash.jpg" loading="lazy" alt="Suelos Bambú">
+        <h3>Bambú Moderno</h3>
+        <p>Sostenible y resistente, perfecto para ambientes modernos.</p>
+    </div>
+        <div class="producto" tabindex="0">
+        <img src="/images/spenser-sembrat-uY0p_lqbWTA-unsplash.jpg" loading="lazy" alt="Suelos Bambú">
+        <h3>Caoba</h3>
+        <p>Color rojizo intenso y su veta fina.</p>
+    </div>
+        <div class="producto" tabindex="0">
+        <img src="/images/brett-jordan-7keYE4KCaUk-unsplash.jpg" loading="lazy" alt="Suelos Bambú">
+        <h3>Arce</h3>
+        <p>Su color claro, su veta fina y uniforme le otorgan una apariencia limpia y moderna.</p>
+    </div>
+        <div class="producto" tabindex="0">
+        <img src="images/mick-haupt-mrUNVv0VdZ4-unsplash.jpg" loading="lazy" alt="Suelos Bambú">
+        <h3>Cerezo</h3>
+        <p>Se caracteriza por su hermoso color rojizo, que tiende a oscurecerse con el tiempo.</p>
+    </div>
+        <div class="producto" tabindex="0">
+        <img src="/images/kurniawan-eka-saputra-Jg-fPGOTk7w-unsplash.jpg" loading="lazy" alt="Suelos Bambú">
+        <h3>Pino</h3>
+        <p>Color claro y su veta natural la hacen popular para pisos de estilo rústico.</p>
+    </div>
+        <div class="producto" tabindex="0">
+        <img src="/images/maxime-favier-D2edo3QBJvs-unsplash.jpg" loading="lazy" alt="Suelos Bambú">
+        <h3>Nogal Brasileño</h3>
+        <p>Madera exótica conocida por ser una de las más duras y duraderas del mundo.</p>
+    </div>
+</div>
+
+<!-- ===== MODAL / OVERLAY ===== -->
+<div class="overlay" id="productoOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <button class="modal-close" id="modalClose" aria-label="Cerrar ventana">✕</button>
+
+    <div class="modal-left">
+        <img id="modalImg" src="" alt="">
+    </div>
+
+    <div class="modal-right">
+    <h3 id="modalTitle">Título</h3>
+    <p id="modalDesc">Descripción</p>
+
+    <div class="modal-actions">
+        <button id="contactBtn" class="btn-contact">Contactar</button>
+    </div>
+    </div>
+</div>
+</div>
+
+</section>
+
+<!-- ===== SOBRE NOSOTROS ===== -->
+<section class="sobre" id="sobre">
+    <h2>Sobre Nosotros</h2>
+    <p>
+    En Infinity Wood Floor Miami nos especializamos en ofrecer suelos de madera de la más alta calidad.
+    Con años de experiencia, nuestro compromiso es brindar durabilidad, diseño y elegancia a cada proyecto.
+    </p>
+</section>
+
+<!-- ===== TESTIMONIOS ===== -->
+<section class="testimonios" id="testimonios">
+    <h2>Lo que dicen nuestros clientes</h2>
+    <div class="grid">
+    <div class="testimonio">
+        "Excelente servicio y los mejores suelos que he visto. Mi casa se ve increíble."
+        <br>– Carlos M.
+    </div>
+    <div class="testimonio">
+        "El equipo fue muy profesional, recomendaría Infinity Wood Floor al 100%."
+        <br>– Ana G.
+    </div>
+    <div class="testimonio">
+        "Durabilidad y diseño, exactamente lo que buscaba."
+        <br>– Jorge P.
+    </div>
+    </div>
+</section>
+
+<!-- ===== CONTACTO ===== -->
+<section class="contacto" id="contacto">    
+    <h2>Contáctanos</h2>
+    <form>
+    <input type="text" placeholder="Nombre completo" required>
+    <input type="email" placeholder="Correo electrónico" required>
+    <textarea rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+    <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>&copy; 2025 Infinity Wood Floor Miami | Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>

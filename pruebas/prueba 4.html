@@ -1,0 +1,238 @@
+<!-- ===== PRODUCTOS ===== -->
+<section class="productos" id="productos">
+  <h2>Nuestros Productos</h2>
+
+  <div class="grid">
+    <div class="producto" tabindex="0">
+      <img src="/images/deborah-cortelazzi-gREquCUXQLI-unsplash (1).jpg" loading="lazy" alt="Suelos Roble">
+      <h3>Roble Natural</h3>
+      <p>Duradero y con un acabado clásico para cualquier hogar.</p>
+    </div>
+
+    <div class="producto" tabindex="0">
+      <img src="/images/clark-van-der-beken-Haog0_r5nCA-unsplash.jpg" loading="lazy" alt="Suelos Nogal">
+      <h3>Nogal Oscuro</h3>
+      <p>Estilo elegante con tonos profundos y sofisticados.</p>
+    </div>
+
+    <div class="producto" tabindex="0">
+      <img src="/images/rvbina-eynCMRr_aQk-unsplash.jpg" loading="lazy" alt="Suelos Bambú">
+      <h3>Bambú Moderno</h3>
+      <p>Sostenible y resistente, perfecto para ambientes modernos.</p>
+    </div>
+
+    <div class="producto" tabindex="0">
+      <img src="/images/spenser-sembrat-uY0p_lqbWTA-unsplash.jpg" loading="lazy" alt="Suelos Caoba">
+      <h3>Caoba</h3>
+      <p>Color rojizo intenso y su veta fina.</p>
+    </div>
+
+    <div class="producto" tabindex="0">
+      <img src="/images/brett-jordan-7keYE4KCaUk-unsplash.jpg" loading="lazy" alt="Suelos Arce">
+      <h3>Arce</h3>
+      <p>Su color claro, su veta fina y uniforme le otorgan una apariencia limpia y moderna.</p>
+    </div>
+
+    <div class="producto" tabindex="0">
+      <img src="images/mick-haupt-mrUNVv0VdZ4-unsplash.jpg" loading="lazy" alt="Suelos Cerezo">
+      <h3>Cerezo</h3>
+      <p>Se caracteriza por su hermoso color rojizo, que tiende a oscurecerse con el tiempo.</p>
+    </div>
+
+    <div class="producto" tabindex="0">
+      <img src="/images/kurniawan-eka-saputra-Jg-fPGOTk7w-unsplash.jpg" loading="lazy" alt="Suelos Pino">
+      <h3>Pino</h3>
+      <p>Color claro y su veta natural la hacen popular para pisos de estilo rústico.</p>
+    </div>
+
+    <div class="producto" tabindex="0">
+      <img src="/images/maxime-favier-D2edo3QBJvs-unsplash.jpg" loading="lazy" alt="Suelos Nogal Brasileño">
+      <h3>Nogal Brasileño</h3>
+      <p>Madera exótica conocida por ser una de las más duras y duraderas del mundo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MODAL / OVERLAY ===== -->
+<div class="overlay" id="productoOverlay" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <button class="modal-close" id="modalClose" aria-label="Cerrar ventana">✕</button>
+
+    <div class="modal-left">
+      <img id="modalImg" src="" alt="">
+    </div>
+
+    <div class="modal-right">
+      <h3 id="modalTitle">Título</h3>
+      <p id="modalDesc">Descripción</p>
+
+      <div class="modal-actions">
+        <button id="contactBtn" class="btn-contact">Contactar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== ESTILOS (puedes moverlos a tu CSS) ===== -->
+<style>
+  /* Layout productos (ajusta según tu estilo) */
+  .productos { padding: 2rem 1rem; max-width: 1100px; margin: 0 auto; }
+  .productos h2 { text-align:center; margin-bottom:1.25rem; font-size:1.8rem; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:1rem; }
+  .producto {
+    background: #fff; border-radius:10px; padding: .9rem; box-shadow: 0 6px 18px rgba(0,0,0,.06);
+    cursor:pointer; transition: transform .18s ease, box-shadow .18s ease;
+    display:flex; flex-direction:column; gap:.6rem; align-items:flex-start;
+  }
+  .producto:hover { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(0,0,0,.08); }
+  .producto img { width:100%; height:150px; object-fit:cover; border-radius:8px; display:block; }
+  .producto h3 { margin:0; font-size:1.05rem; }
+  .producto p { margin:0; color:#555; font-size:.95rem; }
+
+  /* Overlay + modal */
+  .overlay {
+    position:fixed; inset:0; display:flex; align-items:center; justify-content:center;
+    background: rgba(0,0,0,.55); opacity:0; pointer-events:none; transition: opacity .22s ease;
+    z-index:1200;
+  }
+  .overlay.show { opacity:1; pointer-events:auto; }
+
+  .modal {
+    width:100%; max-width:900px; background:#fff; border-radius:12px; overflow:hidden;
+    display:flex; gap:1rem; align-items:stretch; position:relative;
+    transform: translateY(15px) scale(.99); transition: transform .25s ease;
+  }
+  .overlay.show .modal { transform: translateY(0) scale(1); }
+
+  .modal-left { flex:0 0 45%; min-height: 320px; background:#eee; display:flex; align-items:center; justify-content:center; }
+  .modal-left img { width:100%; height:100%; object-fit:cover; display:block; }
+
+  .modal-right { flex:1; padding:1.25rem 1.5rem; display:flex; flex-direction:column; gap:.8rem; }
+  .modal-right h3 { margin:0; font-size:1.4rem; color:#222; }
+  .modal-right p { margin:0; color:#444; line-height:1.6; }
+
+  .modal-actions { margin-top:auto; display:flex; gap:.6rem; align-items:center; }
+  .btn-contact {
+    background:#2d2d2d; color:#fff; border:none; padding:.8rem 1rem; border-radius:8px; cursor:pointer; font-weight:600;
+  }
+
+  /* Close button */
+  .modal-close {
+    position:absolute; top:12px; right:12px; background:#fff; border:none; width:36px; height:36px; border-radius:999px;
+    box-shadow:0 6px 18px rgba(0,0,0,.12); cursor:pointer; font-size:18px; line-height:0; display:flex; align-items:center; justify-content:center;
+    z-index:1300;
+  }
+
+  /* Responsive */
+  @media (max-width:880px){
+    .modal { flex-direction: column; max-width: 92vw; }
+    .modal-left { flex-basis:auto; min-height:200px; }
+    .modal-right { padding:1rem; }
+    .modal-close { right: 8px; top:8px; }
+  }
+
+  /* Accessibility focus */
+  .producto:focus { outline: 3px solid rgba(45,45,45,.08); }
+  .modal-close:focus, .btn-contact:focus { outline: 3px solid rgba(45,45,45,.12); }
+</style>
+
+<!-- ===== SCRIPT (colócalo al final del body) ===== -->
+<script>
+  (function(){
+    const productos = document.querySelectorAll('.productos .producto');
+    const overlay = document.getElementById('productoOverlay');
+    const modalImg = document.getElementById('modalImg');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalClose = document.getElementById('modalClose');
+    const contactBtn = document.getElementById('contactBtn');
+
+    let lastFocused = null;
+
+    function abrirModal(imgSrc, title, desc, imgAlt){
+      // llenar contenido
+      modalImg.src = imgSrc || '';
+      modalImg.alt = imgAlt || title || 'Imagen del producto';
+      modalTitle.textContent = title || 'Producto';
+      modalDesc.textContent = desc || '';
+      // mostrar
+      overlay.classList.add('show');
+      overlay.setAttribute('aria-hidden', 'false');
+
+      // guardar foco para devolverlo al cerrar y mover foco al close
+      lastFocused = document.activeElement;
+      modalClose.focus();
+      // prevenir scroll de fondo
+      document.body.style.overflow = 'hidden';
+    }
+
+    function cerrarModal(){
+      overlay.classList.remove('show');
+      overlay.setAttribute('aria-hidden', 'true');
+
+      // limpiar src después de animación para evitar descargas innecesarias
+      setTimeout(()=> { modalImg.src = ''; }, 300);
+
+      // restaurar scroll
+      document.body.style.overflow = '';
+
+      // devolver foco
+      if(lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+    }
+
+    // asignar evento click/keydown a cada producto
+    productos.forEach(prod => {
+      prod.addEventListener('click', () => {
+        const img = prod.querySelector('img');
+        const h3 = prod.querySelector('h3');
+        const p = prod.querySelector('p');
+
+        abrirModal(
+          img ? img.getAttribute('src') : '',
+          h3 ? h3.textContent.trim() : '',
+          p ? p.textContent.trim() : '',
+          img ? img.getAttribute('alt') : ''
+        );
+      });
+
+      // Open with Enter or Space for keyboard users
+      prod.addEventListener('keydown', (e) => {
+        if(e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          prod.click();
+        }
+      });
+    });
+
+    // Cerrar con X
+    modalClose.addEventListener('click', cerrarModal);
+
+    // Cerrar al click fuera del modal (overlay)
+    overlay.addEventListener('click', (e) => {
+      if(e.target === overlay) cerrarModal();
+    });
+
+    // Cerrar con ESC
+    document.addEventListener('keydown', (e) => {
+      if(e.key === 'Escape' && overlay.classList.contains('show')) cerrarModal();
+    });
+
+    // Acción del botón contactar:
+    contactBtn.addEventListener('click', () => {
+      const producto = modalTitle.textContent || 'producto';
+      // Aquí abrimos un mail prellenado; cambia a WhatsApp o formulario si prefieres
+      const subject = encodeURIComponent(`Interés en: ${producto}`);
+      const body = encodeURIComponent(`Hola,\n\nEstoy interesado en el producto: ${producto}\nPor favor, envíenme más información.\n\nGracias.`);
+      window.location.href = `mailto:contacto@tudominio.com?subject=${subject}&body=${body}`;
+    });
+
+    // Prevent focus from escaping modal while open (simple trap)
+    document.addEventListener('focus', function(e){
+      if(overlay.classList.contains('show') && !overlay.contains(e.target)){
+        e.stopPropagation();
+        modalClose.focus();
+      }
+    }, true);
+
+  })();
+</script>

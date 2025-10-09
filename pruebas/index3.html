@@ -1,0 +1,80 @@
+<section class="testimonios" id="testimonios">
+  <h2>Lo que dicen nuestros clientes</h2>
+  <div class="carrusel">
+    <div class="testimonio activo">
+      "Excelente servicio y los mejores suelos que he visto. Mi casa se ve increíble."
+      <br>– Carlos M.
+    </div>
+    <div class="testimonio">
+      "El equipo fue muy profesional, recomendaría Infinity Wood Floor al 100%."
+      <br>– Ana G.
+    </div>
+    <div class="testimonio">
+      "Durabilidad y diseño, exactamente lo que buscaba."
+      <br>– Jorge P.
+    </div>
+  </div>
+</section>
+
+<style>
+  .testimonios {
+    text-align: center;
+    padding: 2rem;
+    background: #f4f4f4;
+    overflow: hidden; /* para ocultar lo que se sale */
+  }
+
+  .carrusel {
+    position: relative;
+    width: 100%;
+    height: 150px; /* ajusta según lo que midan tus comentarios */
+  }
+
+  .testimonio {
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    opacity: 0;
+    transition: all 1s ease;
+    font-size: 1.2rem;
+    line-height: 1.5;
+  }
+
+  .testimonio.activo {
+    left: 0;
+    opacity: 1;
+  }
+
+  .testimonio.saliendo {
+    left: 100%;
+    opacity: 0;
+  }
+</style>
+
+<script>
+  const testimonios = document.querySelectorAll(".testimonio");
+  let index = 0;
+
+  function mostrarSiguiente() {
+    const actual = testimonios[index];
+    actual.classList.remove("activo");
+    actual.classList.add("saliendo");
+
+    index = (index + 1) % testimonios.length;
+    const siguiente = testimonios[index];
+    siguiente.classList.add("activo");
+
+    // limpiar el que salió después de la animación
+    setTimeout(() => {
+      actual.classList.remove("saliendo");
+      actual.style.left = "-100%"; // lo mandamos a la izquierda otra vez
+    }, 1000);
+  }
+
+  // inicia
+  testimonios[0].classList.add("activo");
+
+  // cambia cada 6 segundos
+  setInterval(mostrarSiguiente, 6000);
+</script>

@@ -1,0 +1,337 @@
+    /* ===== RESET ===== */
+    @import url('https://fonts.googleapis.com/css2?family=Parisienne&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=MonteCarlo&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Petit+Formal+Script&display=swap'); 
+    :root { --typing-duration: 4s; --chars: 24; }
+    * {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    }
+
+    body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #000000;
+    background-image: url(/images/timothy-buck-psrloDbaZc8-unsplash.jpg);
+    background-attachment: fixed;
+    }
+
+    a {
+    text-decoration: none;
+    color: inherit;
+    }
+
+    /* ===== HEADER ===== */
+    header {
+    color: white;
+    padding: 2rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+    header h1 {
+    font-size: 3rem;
+    color: #f8ddcd;
+    font-family: 'MonteCarlo', cursive;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    }
+
+    nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    }
+
+    nav ul li a {
+    color: white;
+    font-weight: bold;
+    }
+
+    nav ul li a:hover {
+    color: #d4a373;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+    background: url('https://images.unsplash.com/photo-1615874959474-d60994a51e55') no-repeat center/cover;
+    color: white;
+    text-align: center;
+    padding: 6rem 2rem;
+    margin-top: 20vh;
+    margin-bottom: 50vh;
+    }
+    .hero h2 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    font-family: 'Parisienne', cursive;
+    text-align: center;
+    }
+
+        .cursor {
+    display: inline-block;
+    width: 2px;
+    background: #333;
+    margin-left: 3px;
+    animation: blink .7s infinite;
+    }
+
+    @keyframes blink {
+    50% { background: transparent; }
+    }
+
+    .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    font-family: 'Poppins', sans-serif;
+    }
+
+    .btn {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    background: #d4a373;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    }
+
+    .btn:hover {
+    background: #b37d50;
+    }
+
+    /* ===== PRODUCTOS ===== */
+    .productos {
+    padding: 3rem 2rem;
+    text-align: center;
+    }
+
+    .productos h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #2c2c2c;
+    font-family: 'MonteCarlo', cursive;
+    }
+
+    h3 {
+    font-family: 'Petit Formal Script', cursive;
+    font-size: 1.5rem;
+    }
+
+    .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    }
+
+    .producto {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    }
+
+    .producto:hover {
+    transform: scale(1.03);
+    }
+
+    .producto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    }
+
+    .producto h3 {
+    padding: 1rem;
+    font-size: 1.2rem;
+    color: #d4a373;
+    }
+
+    .producto p {
+    padding: 0 1rem 1rem;
+    font-size: 0.95rem;
+    }
+
+    /* ===== SOBRE NOSOTROS ===== */
+    .sobre {
+    background: #f0e7db;
+    padding: 3rem 2rem;
+    text-align: center;
+    margin-bottom: 20vh;
+    }
+
+    .sobre h2 {
+    font-size: 2rem;
+    font-family: 'MonteCarlo', cursive;
+    margin-bottom: 1rem;
+    color: #2c2c2c;
+    }
+
+    .sobre p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1rem;
+    }
+
+    /* ===== CONTACTO ===== */
+    .contacto {
+    background: #2c2c2c;
+    color: white;
+    padding: 3rem 2rem;
+    text-align: center;
+    }
+
+    .contacto form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    }
+
+    .contacto input, .contacto textarea {
+    padding: 0.8rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    }
+
+    .contacto button {
+    padding: 0.8rem;
+    background: #d4a373;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    }
+
+    .contacto button:hover {
+    background: #b37d50;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+    background: #1a1a1a;
+    color: #ccc;
+    padding: 1rem 2rem;
+    text-align: center;
+    font-size: 0.9rem;
+    }
+-------
+
+    /* ===== TESTIMONIOS ===== */
+    .testimonios {
+    padding: 3rem 2rem;
+    background: #f4f4f4;
+    text-align: center;
+    overflow: hidden; /* para ocultar lo que se sale */
+    }
+
+    .testimonios h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    font-family: 'MonteCarlo', cursive;
+    }
+
+    .testimonios .grid {
+    gap: 1.5rem;
+    }
+
+    .testimonio {
+    background: white;
+        margin-bottom: 10vh;
+    padding: 2rem;
+    margin-left: 2vw;
+    margin-right: 2vw;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    font-style: italic;
+    }
+
+    .carrusel {
+    position: relative;
+    width: 100%;
+    height: 150px; /* ajusta según lo que midan tus comentarios */
+}
+
+.testimonio {
+    top: 0;
+    opacity: 0;
+    transition: all 1s ease;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.testimonio.activo {
+    left: 0;
+    opacity: 1;
+}
+
+.testimonio.saliendo {
+    left: 100%;
+    opacity: 0;
+}
+
+  /* Layout productos (ajusta según tu estilo) */
+.productos { padding: 2rem 1rem; max-width: 1100px; margin: 0 auto; }
+.productos h2 { text-align:center; margin-bottom:1.25rem; font-size:1.8rem; }
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:1rem; }
+.producto {
+    background: #fff; border-radius:10px; padding: .9rem; box-shadow: 0 6px 18px rgba(0,0,0,.06);
+    cursor:pointer; transition: transform .18s ease, box-shadow .18s ease;
+    display:flex; flex-direction:column; gap:.6rem; align-items:flex-start;
+}
+.producto:hover { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(0,0,0,.08); }
+.producto img { width:100%; height:150px; object-fit:cover; border-radius:8px; display:block; }
+.producto h3 { margin:0; font-size:1.05rem; }
+.producto p { margin:0; color:#555; font-size:.95rem; }
+
+  /* Overlay + modal */
+.overlay {
+    position:fixed; inset:0; display:flex; align-items:center; justify-content:center;
+    background: rgba(0,0,0,.55); opacity:0; pointer-events:none; transition: opacity .22s ease;
+    z-index:1200;
+}
+.overlay.show { opacity:1; pointer-events:auto; }
+
+.modal {
+    width:100%; max-width:900px; background:#fff; border-radius:12px; overflow:hidden;
+    display:flex; gap:1rem; align-items:stretch; position:relative;
+    transform: translateY(15px) scale(.99); transition: transform .25s ease;
+}
+.overlay.show .modal { transform: translateY(0) scale(1); }
+
+.modal-left { flex:0 0 45%; min-height: 320px; background:#eee; display:flex; align-items:center; justify-content:center; }
+.modal-left img { width:100%; height:100%; object-fit:cover; display:block; }
+
+.modal-right { flex:1; padding:1.25rem 1.5rem; display:flex; flex-direction:column; gap:.8rem; }
+.modal-right h3 { margin:0; font-size:1.4rem; color:#222; }
+.modal-right p { margin:0; color:#444; line-height:1.6; }
+
+.modal-actions { margin-top:auto; display:flex; gap:.6rem; align-items:center; }
+.btn-contact {
+    background:#2d2d2d; color:#fff; border:none; padding:.8rem 1rem; border-radius:8px; cursor:pointer; font-weight:600;
+}
+
+  /* Close button */
+.modal-close {
+    position:absolute; top:12px; right:12px; background:#fff; border:none; width:36px; height:36px; border-radius:999px;
+    box-shadow:0 6px 18px rgba(0,0,0,.12); cursor:pointer; font-size:18px; line-height:0; display:flex; align-items:center; justify-content:center;
+    z-index:1300;
+}
+
+  /* Responsive */
+@media (max-width:880px){
+    .modal { flex-direction: column; max-width: 92vw; }
+    .modal-left { flex-basis:auto; min-height:200px; }
+    .modal-right { padding:1rem; }
+    .modal-close { right: 8px; top:8px; }
+}
+
+  /* Accessibility focus */
+.producto:focus { outline: 3px solid rgba(45,45,45,.08); }
+.modal-close:focus, .btn-contact:focus { outline: 3px solid rgba(45,45,45,.12); }

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Typing Effect con JS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #f4f4f4;
+    }
+
+    h2 {
+      font-family: 'Parisienne', cursive;
+      font-size: 4rem;
+      margin: 0;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      background: #333;
+      margin-left: 3px;
+      animation: blink .7s infinite;
+    }
+
+    @keyframes blink {
+      50% { background: transparent; }
+    }
+  </style>
+</head>
+<body>
+  <h2 id="typing"></h2><div class="cursor"></div>
+
+  <script>
+    const text = "Suelos de Madera Premium";
+    const typingElement = document.getElementById("typing");
+    let i = 0;
+
+    function type() {
+      if (i < text.length) {
+        typingElement.textContent += text.charAt(i);
+        i++;
+        setTimeout(type, 120); // velocidad de escritura en ms
+      }
+    }
+
+    type();
+  </script>
+</body>
+</html>
